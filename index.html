@@ -40,7 +40,14 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:v
 button{font:500 13px var(--body);background:none;color:var(--ink);border:1px solid var(--line);padding:3px 10px;cursor:pointer;margin-left:8px}
 @media(max-width:640px){.hero,.grid{grid-template-columns:minmax(0,1fr)}.hero{padding-block:32px}.wide .thumb{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){.thumb{transition:none}}
-img.thumb,img.portrait{width:100%;height:auto;object-fit:cover;padding:0;box-sizing:border-box}
+img.thumb, img.portrait {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  object-fit: contain;          /* show the whole image, no cropping */
+  object-position: center;
+  background: var(--tile);      /* fills the leftover space */
+}
 </style>
 </head>
 <body>
