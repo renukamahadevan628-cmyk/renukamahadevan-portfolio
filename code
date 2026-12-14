@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Renuka Mahadevan</title>
+<meta name="claude:search" content="Portfolio of Renuka Mahadevan, an aerospace engineering student at NC State graduating May 2027. Shows projects, internship experience, skills, education and contact email.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: top menu, split hero, project tile grid; project and About pages are hash views */
+:root{--bg:#ffffff;--ink:#111214;--muted:#5d626b;--line:#e4e5e8;--tile:#eef0f3;--accent:#b8450f;--display:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1011;--ink:#f0f1f3;--muted:#a2a7b0;--line:#2a2c30;--tile:#1b1d21;--accent:#ff9a62;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1011;--ink:#f0f1f3;--muted:#a2a7b0;--line:#2a2c30;--tile:#1b1d21;--accent:#ff9a62;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.5vw,56px)}h2{font-size:26px;margin-bottom:16px}h3{font-size:21px}
+p{max-width:65ch;margin:10px 0}a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px}
+header .name{font:700 18px var(--display);text-decoration:none}
+nav{display:flex;gap:22px}nav a{text-decoration:none;color:var(--muted);font-weight:500}nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:40px;align-items:center;padding-block:56px}
+.portrait{aspect-ratio:1;background:var(--tile);display:grid;place-items:center;font:700 clamp(64px,12vw,128px) var(--display);color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
+.card{text-decoration:none;display:block}.card.wide{grid-column:1/-1}
+.thumb{aspect-ratio:4/3;background:var(--tile);display:flex;align-items:flex-end;padding:20px;font:700 clamp(24px,4vw,44px)/1.1 var(--display);color:var(--muted);transition:color .2s,transform .2s}
+.wide .thumb{aspect-ratio:21/9}
+.card:hover .thumb{color:var(--accent);transform:translateY(-4px)}
+.card h3{margin-top:12px}.meta{color:var(--muted);margin:2px 0}
+.page{padding-block:40px;max-width:720px}.back{color:var(--muted)}
+.specs{display:flex;flex-wrap:wrap;gap:8px 28px;border-block:1px solid var(--line);padding:12px 0;margin:18px 0}
+.specs b{font:700 24px var(--display);display:block}.specs span{color:var(--muted);font-size:14px}
+ul{padding-left:18px}li{margin-bottom:6px}
+.about section{margin-top:40px}.about article{margin-bottom:26px}
+dt{font-weight:600}dd{margin:0 0 10px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+button{font:500 13px var(--body);background:none;color:var(--ink);border:1px solid var(--line);padding:3px 10px;cursor:pointer;margin-left:8px}
+@media(max-width:640px){.hero,.grid{grid-template-columns:minmax(0,1fr)}.hero{padding-block:32px}.wide .thumb{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.thumb{transition:none}}
+img.thumb,img.portrait{width:100%;height:auto;object-fit:cover;padding:0;box-sizing:border-box}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="name" href="#projects">Renuka Mahadevan</a><nav><a href="#projects" data-n="projects">Projects</a><a href="#about" data-n="about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="view" id="v-projects">
+<div class="hero"><div class="portrait" aria-hidden="true">RM</div><div><h1>Engineer focused on aircraft design and hands-on hardware.</h1>
+<p>I'm an aerospace engineering student at NC State, minoring in computer programming and graduating in May 2027. I design, analyze and build hardware for aircraft, spacecraft test setups and underwater robots.</p></div></div>
+<h2>Projects</h2><p class="meta">Select a project to learn more.</p><div class="grid"><a class="card wide" href="#flock"><div class="thumb" aria-hidden="true">FLOCK</div><h3>FLOCK: inspection UAV</h3><p class="meta">Senior design · 2026 to present</p></a><a class="card" href="#robosub"><div class="thumb" aria-hidden="true">RoboSub</div><h3>AquaPack autonomous RoboSub</h3><p class="meta">Robotics club · 2023 to present</p></a><a class="card" href="#chamber"><div class="thumb" aria-hidden="true">Vacuum chamber</div><h3>Vacuum chamber hardware</h3><p class="meta">Johns Hopkins APL · 2026</p></a><a class="card" href="#robot-arm"><div class="thumb" aria-hidden="true">Robot arm</div><h3>Six-axis arm automation</h3><p class="meta">Johns Hopkins APL · 2026</p></a><a class="card" href="#tooling"><div class="thumb" aria-hidden="true">Tooling tracking</div><h3>Tooling and calibration tracking</h3><p class="meta">Ontic Aerospace · 2024</p></a></div></div>
+<article class="page view" id="v-flock" hidden><a class="back" href="#projects">← All projects</a><h1>FLOCK: inspection UAV</h1><p class="meta">Senior design · 2026 to present</p><p class="meta">Stability and Controls Lead, Test and Safety Lead</p><p>FLOCK (Fixed-Wing Line Observation and Condition Keeper) is a concept for semi-autonomous UAVs that fly long corridors from a central base to inspect transmission lines with thermal and visual sensors.</p><div class="specs"><div><b>2.44 m</b><span>wing span</span></div><div><b>1.35 m²</b><span>wing area</span></div><div><b>4.41</b><span>aspect ratio</span></div><div><b>NACA 4412</b><span>wing airfoil</span></div></div><ul><li>Own stability analysis, test planning and verification.</li><li>Perform hand calculations for stability and structural sizing to support configuration decisions.</li><li>Write test plans, procedures and verification documents, and balance weight, structural and stability requirements with the structures and propulsion leads.</li><li>Presented design updates at PDR and CDR. Build and flight test are planned for spring 2027.</li></ul></article><article class="page view" id="v-robosub" hidden><a class="back" href="#projects">← All projects</a><h1>AquaPack autonomous RoboSub</h1><p class="meta">Robotics club · 2023 to present</p><ul><li>Ran structural FEA on high-stress parts to guide design updates, cutting part failures in competition testing by 50%.</li><li>Designed thruster mounts and torpedo launchers, and machined the thruster mounts on a CNC mill.</li><li>Modeled 10+ components in SolidWorks and Onshape and coordinated integration with the electrical and software teams.</li></ul></article><article class="page view" id="v-chamber" hidden><a class="back" href="#projects">← All projects</a><h1>Vacuum chamber hardware</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed, modeled and prototyped 5+ support components in SolidWorks and Creo, from design through fabrication and integration.</li><li>Managed design files in Windchill and worked with engineers to resolve CAD and fit issues.</li></ul></article><article class="page view" id="v-robot-arm" hidden><a class="back" href="#projects">← All projects</a><h1>Six-axis arm automation</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed a mounting plate for the robotic arm and defined its interfaces to an existing lab setup.</li><li>Programmed the Epson arm and gripper in Python to automate fiber-optic positioning supporting NASA's Europa Clipper mission.</li></ul></article><article class="page view" id="v-tooling" hidden><a class="back" href="#projects">← All projects</a><h1>Tooling and calibration tracking</h1><p class="meta">Ontic Aerospace · 2024</p><ul><li>Automated tooling inventory and calibration tracking in Excel, improving reporting efficiency by 70% and saving an estimated $20,000 in technician labor.</li><li>Managed 80+ mechanical and electronic assets with 100% calibration traceability in an AS9100D-regulated setting.</li><li>Built SolidWorks tooling models and produced 25+ laser-etched identifiers.</li></ul></article>
+<div class="view page about" id="v-about" hidden><h1>About</h1><section><h2>Experience</h2><div class="items">
+ <article><h3>Johns Hopkins Applied Physics Laboratory</h3>
+  <p class="meta">Applied Space Research Intern · Laurel, MD · May to Aug 2026</p>
+  <ul><li>Designed, modeled and prototyped 5+ support components for a vacuum chamber assembly in SolidWorks and Creo, through fabrication and integration.</li>
+  <li>Designed a robotic arm mounting plate and defined its interfaces to an existing lab setup.</li>
+  <li>Programmed a six-axis Epson arm and gripper in Python to automate fiber-optic positioning supporting NASA's Europa Clipper mission.</li>
+  <li>Supported PCB inspection, soldering, cable fabrication and wire harness construction; managed design files in Windchill.</li></ul></article>
+ <article><h3>Ontic Aerospace</h3>
+  <p class="meta">Engineering Intern · Creedmoor, NC · May to Aug 2024</p>
+  <ul><li>Automated tooling inventory and calibration tracking in Excel, improving reporting efficiency by 70% and saving an estimated $20,000 in technician labor.</li>
+  <li>Managed 80+ mechanical and electronic assets with 100% calibration traceability in an AS9100D-regulated setting.</li>
+  <li>Built SolidWorks tooling models and produced 25+ laser-etched identifiers.</li></ul></article>
+</div></section>
+
+<section><h2>Skills</h2><dl>
+ <div><dt>CAD and data management</dt><dd>SolidWorks (Certified Associate), Creo Parametric, Onshape, Windchill</dd></div>
+ <div><dt>Drawings</dt><dd>Engineering and assembly drawings, basic GD&amp;T, specifications and schematics</dd></div>
+ <div><dt>Analysis and programming</dt><dd>ANSYS Mechanical, structural FEA, MATLAB, Python</dd></div>
+ <div><dt>Fabrication and hardware</dt><dd>CNC, 3D printing, laser cutting, prototype assembly, soldering, wire harnesses and cables, troubleshooting</dd></div>
+</dl></section>
+
+<section><h2>Education</h2><div>
+ <h3>North Carolina State University</h3>
+ <p class="meta">B.S. Aerospace Engineering · GPA 3.70 · Expected May 2027</p>
+ <p>Coursework: Foundation of Graphics (SolidWorks), Statics and Dynamics, Finite Element Analysis, Aerospace Structures I and II, Solid Mechanics, Thermal-Fluid Sciences, Fundamentals of Vibrations.</p>
+</div></section>
+</div>
+</main>
+<footer id="contact"><span>Contact: <span id="em">rdmahade@ncsu.edu</span><button id="copy" type="button">Copy email</button></span><span>Cary, NC · © 2026 Renuka Mahadevan</span></footer>
+</div>
+<script>
+function show(){
+ var h=location.hash.slice(1),c=h==='contact';
+ if(c){document.getElementById('contact').scrollIntoView();return}
+ var v=document.getElementById('v-'+h)?h:'projects';
+ document.querySelectorAll('.view').forEach(function(e){e.hidden=e.id!=='v-'+v});
+ document.querySelectorAll('[data-n]').forEach(function(a){a.dataset.n===(v==='about'?'about':'projects')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ scrollTo(0,0)
+}
+addEventListener('hashchange',show);show();
+document.getElementById('copy').addEventListener('click',function(){
+ var b=this,e=document.getElementById('em');
+ function sel(){var r=document.createRange();r.selectNodeContents(e);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy'}
+ try{navigator.clipboard.writeText(e.textContent).then(function(){b.textContent='Copied'},sel)}catch(x){sel()}
+});
+</script>
+
+</body>
+</html>
