@@ -63,14 +63,26 @@ img.thumb, img.portrait {
 <h1>FLOCK: inspection UAV</h1>
 <p class="meta">Senior design · 2026 to present · Stability and Controls Lead, Test and Safety Lead</p>
 
-<p>A team of six designed a semi-autonomous fixed-wing UAV that inspects power transmission lines with thermal and visual sensors, for NASA's Gateway to Blue Skies competition. I lead the stability and controls work and the test and safety planning.</p>
+<p>A team of six at NC State designed a semi-autonomous fixed-wing UAV that inspects power transmission lines with thermal and visual sensors, for NASA's Gateway to Blue Skies competition. The aircraft is a 20 lb dual-tractor design with a 2.44 m wing span. It flies at 100 to 150 ft AGL and has to keep flying when GPS is lost.</p>
 
 <div class="specs"><div><b>2.44 m</b><span>wing span</span></div><div><b>20 lb</b><span>aircraft weight</span></div><div><b>23 min</b><span>predicted endurance</span></div><div><b>11.8 NM</b><span>predicted range</span></div></div>
 
-<h2>What I did</h2>
-<p>I sized the tails and set the CG and static margin by hand calculation, then confirmed with Flow5/XFLR5 simulation that the aircraft is stable in pitch, roll and yaw. I also wrote the verification plans that tie each requirement to a physical test, with clear pass criteria. I work with the structures and propulsion leads to balance weight, strength and stability, and I presented the design at PDR and CDR.</p>
+<h2>Team collaboration</h2>
+<p>As Stability and Controls Lead, I work most closely with the structures and propulsion leads, because tail size, CG and weight limit each other. Propulsion confirmed the motors and batteries can carry up to about 22 lb. That gives us roughly 2 lb of margin over our 20 lb CAD estimate, so the structures team has room to add material without losing thrust. Structures ran FEA at 3G on the wing spar, ribs and fuselage, and every part cleared the required factor of safety of 1.5. I take their component masses and CG locations and feed them back into my stability model. I also present design updates to our instructor at PDR and CDR.</p>
 
-<p class="meta"><b>Skills:</b> stability and control analysis, Flow5/XFLR5, ANSYS, MATLAB, test planning, requirements verification</p>
+<h2>Design iteration</h2>
+<p>I started with hand calculations that sized the horizontal and vertical tails against our tail volume requirements and placed the CG for a target static margin. Then I refined the design with vortex-panel simulation in Flow5/XFLR5. Between PDR and CDR the internal layout matured, so I re-ran the analysis with updated mass, CG and cruise speed, and the CG moved aft from the first estimate. When fuselage geometry caused unrealistic pressure spikes in the mesh, I simulated without it and documented the error that introduced. The final design is statically stable in pitch, roll and yaw. ANSYS Fluent is planned as an independent cross-check.</p>
+
+<h2>Test procedures</h2>
+<p>As Test and Safety Lead, I write the verification plans that tie each requirement to a physical test. Every plan lists the hardware, location, schedule and method. Each also has three levels of success, so a pass or fail is clear before we run the test. The planned tests, all scheduled for January and February 2027 ahead of flight test, are:</p>
+<ul>
+<li>Static thrust and cruise endurance tests on a thrust stand, with safety gear (LiPo bags, fire extinguisher, propeller guards).</li>
+<li>A wing loading test that compares measured deflection to the FEA prediction within 15%, 10% or 5%.</li>
+<li>A landing gear drop test and a CG measurement to within 1.5, 1.0 or 0.5 cm.</li>
+<li>A transmitter range and latency test on an iron bird.</li>
+</ul>
+
+<p class="meta"><b>Skills:</b> stability and control analysis, Flow5/XFLR5, ANSYS, MATLAB, test planning, requirements verification, cross-team coordination</p>
 <p class="meta">Build and flight test are planned for spring 2027.</p>
 </article>
 </article><article class="page view" id="v-robosub" hidden><a class="back" href="#projects">← All projects</a><h1>AquaPack autonomous RoboSub</h1><p class="meta">Robotics club · 2023 to present</p><ul><li>Ran structural FEA on high-stress parts to guide design updates, cutting part failures in competition testing by 50%.</li><li>Designed thruster mounts and torpedo launchers, and machined the thruster mounts on a CNC mill.</li><li>Modeled 10+ components in SolidWorks and Onshape and coordinated integration with the electrical and software teams.</li></ul></article><article class="page view" id="v-chamber" hidden><a class="back" href="#projects">← All projects</a><h1>Vacuum chamber hardware</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed, modeled and prototyped 5+ support components in SolidWorks and Creo, from design through fabrication and integration.</li><li>Managed design files in Windchill and worked with engineers to resolve CAD and fit issues.</li></ul></article><article class="page view" id="v-robot-arm" hidden><a class="back" href="#projects">← All projects</a><h1>Six-axis arm automation</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed a mounting plate for the robotic arm and defined its interfaces to an existing lab setup.</li><li>Programmed the Epson arm and gripper in Python to automate fiber-optic positioning supporting NASA's Europa Clipper mission.</li></ul></article><article class="page view" id="v-tooling" hidden><a class="back" href="#projects">← All projects</a><h1>Tooling and calibration tracking</h1><p class="meta">Ontic Aerospace · 2024</p><ul><li>Automated tooling inventory and calibration tracking in Excel, improving reporting efficiency by 70% and saving an estimated $20,000 in technician labor.</li><li>Managed 80+ mechanical and electronic assets with 100% calibration traceability in an AS9100D-regulated setting.</li><li>Built SolidWorks tooling models and produced 25+ laser-etched identifiers.</li></ul></article>
