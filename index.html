@@ -85,14 +85,34 @@ img.thumb, img.portrait {
 <p class="meta"><b>Skills:</b> stability and control analysis, Flow5/XFLR5, ANSYS, MATLAB, test planning, requirements verification, cross-team coordination</p>
 <p class="meta">Build and flight test are planned for spring 2027.</p>
 </article>
-</article><article class="page view" id="v-robosub" hidden><a class="back" href="#projects">← All projects</a><h1>AquaPack autonomous RoboSub</h1><p class="meta">Robotics club · 2023 to present</p><ul><li>Ran structural FEA on high-stress parts to guide design updates, cutting part failures in competition testing by 50%.</li><li>Designed thruster mounts and torpedo launchers, and machined the thruster mounts on a CNC mill.</li><li>Modeled 10+ components in SolidWorks and Onshape and coordinated integration with the electrical and software teams.</li></ul></article><article class="page view" id="v-chamber" hidden><a class="back" href="#projects">← All projects</a><h1>Vacuum chamber hardware</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed, modeled and prototyped 5+ support components in SolidWorks and Creo, from design through fabrication and integration.</li><li>Managed design files in Windchill and worked with engineers to resolve CAD and fit issues.</li></ul></article><article class="page view" id="v-robot-arm" hidden><a class="back" href="#projects">← All projects</a><h1>Six-axis arm automation</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed a mounting plate for the robotic arm and defined its interfaces to an existing lab setup.</li><li>Programmed the Epson arm and gripper in Python to automate fiber-optic positioning supporting NASA's Europa Clipper mission.</li></ul></article><article class="page view" id="v-tooling" hidden><a class="back" href="#projects">← All projects</a><h1>Tooling and calibration tracking</h1><p class="meta">Ontic Aerospace · 2024</p><ul><li>Automated tooling inventory and calibration tracking in Excel, improving reporting efficiency by 70% and saving an estimated $20,000 in technician labor.</li><li>Managed 80+ mechanical and electronic assets with 100% calibration traceability in an AS9100D-regulated setting.</li><li>Built SolidWorks tooling models and produced 25+ laser-etched identifiers.</li></ul></article>
-<div class="view page about" id="v-about" hidden><h1>About</h1><section><h2>Experience</h2><div class="items">
-  <article><h3>Aquapack Robotics</h3>
-  <p class="meta">Mechanical Subteam Member · Raleigh, NC · August 2023 to Present</p>
-  <ul><li>Built 3D CAD models for 10+ components in SolidWorks and Onshape. Designed thruster mounts and torpedo launchers for an autonomous RoboSub vehicle and machined the thruster mounts on a CNC mill.</li>
-  <li>Maintained engineering documentation, including mechanical designs, FEA results, and assembly workflows.</li>
-  <li>Ran structural FEA on high-stress components to guide design updates so part failures in competition testing fell by 50%.</li>
-  <li>Collaborated with the electrical and software teams on hardware integration and subsystem compatibility.</li></ul></article>
+<article class="page view" id="v-robosub" hidden>
+<a class="back" href="#projects">← All projects</a>
+<h1>AquaPack autonomous RoboSub</h1>
+<p class="meta">Robotics club · Mechanical subteam · 2023 to present</p>
+
+<p>AquaPack is NC State's student team that builds an autonomous underwater robot (SeaWolf) for the RoboSub competition. On the mechanical subteam, I model parts in SolidWorks and Onshape and run structural FEA on high-stress parts. In competition testing, FEA-guided design changes cut part failures by 50%. I also work with the electrical and software teams on integration. Three projects show my work best.</p>
+
+<h2>Designing thruster mounts</h2>
+<p>The robot needs control in all six degrees of freedom within a power budget. Our team of ten chose eight Blue Robotics T200 thrusters. Four sit horizontally at 45° near the corners for forward motion, sideways motion and yaw. Four sit vertically, two per side, for depth, pitch and roll. No two thrusters can overlap, because their water streams would cross. I helped design the angled brackets that join each thruster's standard mount to the frame.</p>
+<p>We reviewed the design as a team and kept changing it. When we found the angled thrusters had to sit lower for submergence, we moved them in CAD. Our first 3D-printed prototype failed on its first print, so we calibrated the printers and reprinted. FEA on the top bracket showed us to remove the middle holes for strength. We then manufactured and deburred both bracket types and fit-tested them on the thrusters.</p>
+
+<h2>Designing the torpedo launcher</h2>
+<p>The previous launcher (01) was too weak, kept malfunctioning, and couldn't reach the buoy. For launcher 02, our team of five used a stronger spring, a ratchet and pawl that holds the spring loaded, and a servo that releases it. Reloading is manual with a ratchet wrench. We worked from a list of requirements: it had to fit the frame, hit the buoy at a set distance, and use enough spring force without needing extreme depth.</p>
+<p>Testing drove most of the redesigns:</p>
+<ul>
+<li>Torsion springs couldn't keep the pawl engaged, so we switched to extension springs.</li>
+<li>The flanges broke from the impulse when the launcher stopped, so we reinforced them. A 15-minute continuous fire-and-reload test then passed.</li>
+<li>The servo couldn't lift the pawl, so we lengthened its moment arm.</li>
+<li>PETG parts were less stable than PLA, and the barrel prototypes split along their print layers. We optimized the geometry for 3D printing and added aluminum reinforcement plates.</li>
+</ul>
+<p>In fall 2026, we fired the launcher 10 times about 3 ft underwater. The first seven shots flew about 5 ft. Then the interior waterlogged and the seam between the two halves spread open, so distance fell to about 4 ft and the torpedo lost stability. In response, the team is moving to 100% infill, a thinner body, and an extra screw to hold the halves together. It also moved the mount, because the bottom is reserved for a second camera.</p>
+
+<h2>Researching a new kill switch</h2>
+<p>The current kill switch is a toggle on the side of the robot. During pool tests it is hard to reach when the robot sinks or spins. A four-person team (me, Zeta Held, Sudi Thota and Li Yeong) is replacing it. We follow four steps: research, design a mount, order and fabricate, and wire it with the electrical subteam. I handled the research in step one.</p>
+<p>We compared push buttons, magnetic reed switches and pull-plug switches. Along the way we corrected a misunderstanding about how magnetic switches work: they trigger when the two halves pull apart, so they need a mount that snaps together and releases. We asked electrical about voltage and current limits and the idea of a rope around the robot. We narrowed the list to reed switches and compared candidates by waterproof rating. A McMaster industrial magnetic switch and a circular reed switch (rated 110 V, 5 A) both carry an IP68 rating. A door-sensor switch is not rated for water, so we ruled it out. Mounting is next. We plan a magnet on a stiff handle rather than a rope, which could snag the robot.</p>
+
+<p class="meta"><b>Skills:</b> SolidWorks, Onshape, FEA, 3D printing, waterjet and CNC fabrication, design iteration, test planning, cross-team integration</p>
+</article>
  <article><h3>Johns Hopkins Applied Physics Laboratory</h3>
   <p class="meta">Applied Space Research Intern · Laurel, MD · May to Aug 2026</p>
   <ul><li>Designed, modeled and prototyped 5+ support components for a vacuum chamber assembly in SolidWorks and Creo, through fabrication and integration.</li>
