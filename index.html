@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}.fig{margin:22px 0}.fig img{display:block;width:100%;height:auto;background:var(--tile)}.fig figcaption{color:var(--muted);font-size:14px;margin-top:6px}
+</style>
 <title>Renuka Mahadevan</title>
 <meta name="claude:search" content="Portfolio of Renuka Mahadevan, an aerospace engineering student at NC State graduating May 2027. Shows projects, internship experience, skills, education and contact email.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -134,8 +135,13 @@ img.thumb, img.portrait {
 
 <div class="specs"><div><b>5+</b><span>support components</span></div><div><b>600 lb</b><span>estimated chamber weight</span></div><div><b>Creo</b><span>Parametric and Simulate</span></div></div>
 
+
+<figure class="fig"><img src="socrates.png" alt="CAD model of the full SOCRATES setup: vacuum chamber on support structures, with the robotic arm and optical table"><figcaption>The full SOCRATES setup in CAD.</figcaption></figure>
 <h2>Design process</h2>
 <p>I sketched the support geometry by hand with dimensions, then modeled the supports in Creo Parametric against the chamber model. I designed, prototyped and integrated more than five support components, and I managed the design files in Windchill. When we found CAD and fit issues, I worked with the engineers to resolve them. I had never used Creo before this summer.</p>
+<figure class="fig"><img src="supports.png" alt="CAD model of one of the vacuum chamber support structures"><figcaption>One of the support structures, modeled in Creo Parametric.</figcaption></figure>
+<figure class="fig"><img src="supports%20slide.png" alt="Collage of the support structure design process: hand sketches with dimensions, CAD models and the supports under the chamber"><figcaption>From hand sketch to CAD to the supports holding the chamber.</figcaption></figure>
+
 
 <h2>Learning industry design standards</h2>
 <p>An engineer at APL taught me the standards for dimensions, tolerances, materials, fasteners, drawings and documentation. I then applied them to my CAD models and engineering workflow.</p>
@@ -155,6 +161,8 @@ img.thumb, img.portrait {
 
 <h2>Programming the arm and gripper</h2>
 <p>The arm and gripper move the fiber-optic cable into position. I wrote the Python that controls both. I also wired the gripper's cable, working from its pin assignment table.</p>
+<figure class="fig"><img src="robot%20arm%203.png" alt="Epson six-axis robotic arm holding the gripper in the lab"><figcaption>The Epson six-axis arm and gripper in the lab.</figcaption></figure>
+
 
 <h2>Problems along the way</h2>
 <ul>
@@ -172,6 +180,9 @@ img.thumb, img.portrait {
 <li>How do we line the cable up with the ports exactly?</li>
 </ul>
 <p>For the last question I designed a mounting plate with a slot that holds the optic cable over the ports, so it sits perfectly in line. I defined the plate's interfaces to the existing lab setup.</p>
+<figure class="fig"><img src="robot%20arm%201.png" alt="The robotic arm next to the SOCRATES chamber port ring"><figcaption>The arm working next to the SOCRATES chamber ports.</figcaption></figure>
+<figure class="fig"><img src="robot%20arm%202.png" alt="Close-up of the arm and fiber-optic cable positioned at the chamber port"><figcaption>Positioning the fiber-optic cable at a chamber port.</figcaption></figure>
+
 
 <h2>Optical setups in Zemax</h2>
 <p>I also created optical setups in Zemax as part of this project.</p>
