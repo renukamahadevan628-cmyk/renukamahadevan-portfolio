@@ -125,9 +125,59 @@ img.thumb, img.portrait {
 <p class="meta"><b>Skills:</b> SolidWorks, Onshape, FEA, 3D printing, waterjet and CNC fabrication, design iteration, test planning, cross-team integration</p>
 </article>
 
-<article class="page view" id="v-chamber" hidden><a class="back" href="#projects">← All projects</a><h1>Vacuum chamber hardware</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed, modeled and prototyped 5+ support components in SolidWorks and Creo, from design through fabrication and integration.</li><li>Managed design files in Windchill and worked with engineers to resolve CAD and fit issues.</li></ul></article>
+<article class="page view" id="v-chamber" hidden>
+<a class="back" href="#projects">← All projects</a>
+<h1>Vacuum chamber hardware</h1>
+<p class="meta">Johns Hopkins APL · Applied Space Research Intern · Summer 2026</p>
 
-<article class="page view" id="v-robot-arm" hidden><a class="back" href="#projects">← All projects</a><h1>Six-axis arm automation</h1><p class="meta">Johns Hopkins APL · 2026</p><ul><li>Designed a mounting plate for the robotic arm and defined its interfaces to an existing lab setup.</li><li>Programmed the Epson arm and gripper in Python to automate fiber-optic positioning supporting NASA's Europa Clipper mission.</li></ul></article>
+<p>I worked on SOCRATES, an APL lab facility for studying irradiated materials from Europa's surface. It will be the only facility that can irradiate Europa-analog material at Europa-relevant temperatures and collect visible and near-infrared reflectance spectra. The data supports what Europa Clipper's EIS and MISE instruments will collect. My job was to design the support structures that hold the facility's vacuum chamber.</p>
+
+<div class="specs"><div><b>5+</b><span>support components</span></div><div><b>600 lb</b><span>estimated chamber weight</span></div><div><b>Creo</b><span>Parametric and Simulate</span></div></div>
+
+<h2>Design process</h2>
+<p>I sketched the support geometry by hand with dimensions, then modeled the supports in Creo Parametric against the chamber model. I designed, prototyped and integrated more than five support components, and I managed the design files in Windchill. When we found CAD and fit issues, I worked with the engineers to resolve them. I had never used Creo before this summer.</p>
+
+<h2>Learning industry design standards</h2>
+<p>An engineer at APL taught me the standards for dimensions, tolerances, materials, fasteners, drawings and documentation. I then applied them to my CAD models and engineering workflow.</p>
+
+<h2>Checking the supports with simulation</h2>
+<p>I used Creo Simulate to analyze the weight of the chamber on the support structures. The chamber's estimated weight is 600 lb.</p>
+
+<p class="meta"><b>Skills:</b> Creo Parametric, Creo Simulate, SolidWorks, Windchill, engineering drawings, tolerancing and standards, prototyping</p>
+</article>
+
+<article class="page view" id="v-robot-arm" hidden>
+<a class="back" href="#projects">← All projects</a>
+<h1>Six-axis arm automation</h1>
+<p class="meta">Johns Hopkins APL · Applied Space Research Intern · Summer 2026</p>
+
+<p>SOCRATES needs light from a fiber-optic cable placed precisely at the chamber ports. I programmed an Epson six-axis robotic arm and a DH-Robotics gripper in Python to automate that positioning, supporting NASA's Europa Clipper mission. I also designed the plate that connects the arm's setup to the chamber.</p>
+
+<h2>Programming the arm and gripper</h2>
+<p>The arm and gripper move the fiber-optic cable into position. I wrote the Python that controls both. I also wired the gripper's cable, working from its pin assignment table.</p>
+
+<h2>Problems along the way</h2>
+<ul>
+<li>An important cable broke in the first week.</li>
+<li>I couldn't find proper manuals for the DH-Robotics gripper.</li>
+<li>The gripper's software application was in a foreign language.</li>
+<li>I had no electrical engineering experience. I learned soldering, wire harness building, pin assignments and connector termination.</li>
+</ul>
+
+<h2>Integrating into SOCRATES</h2>
+<p>I had to answer three questions before the arm could work at the chamber:</p>
+<ul>
+<li>How do we move the arm around the light source and the optical setup?</li>
+<li>How will the fiber-optic cable affect the arm's movement?</li>
+<li>How do we line the cable up with the ports exactly?</li>
+</ul>
+<p>For the last question I designed a mounting plate with a slot that holds the optic cable over the ports, so it sits perfectly in line. I defined the plate's interfaces to the existing lab setup.</p>
+
+<h2>Optical setups in Zemax</h2>
+<p>I also created optical setups in Zemax as part of this project.</p>
+
+<p class="meta"><b>Skills:</b> Python, robotic arm programming, soldering, wire harnesses, connector termination, SolidWorks, Zemax, hardware troubleshooting</p>
+</article>
 
 <article class="page view" id="v-tooling" hidden><a class="back" href="#projects">← All projects</a><h1>Tooling and calibration tracking</h1><p class="meta">Ontic Aerospace · 2024</p><ul><li>Automated tooling inventory and calibration tracking in Excel, improving reporting efficiency by 70% and saving an estimated $20,000 in technician labor.</li><li>Managed 80+ mechanical and electronic assets with 100% calibration traceability in an AS9100D-regulated setting.</li><li>Built SolidWorks tooling models and produced 25+ laser-etched identifiers.</li></ul></article>
 
